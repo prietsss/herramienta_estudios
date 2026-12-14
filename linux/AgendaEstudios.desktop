@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Name=Agenda de estudios
+Comment=Calendario, horario, tareas y temporizador de estudio
+Exec=omarchy-launch-webapp https://prietsss.github.io/herramienta_estudios/
+Terminal=false
+Type=Application
+Icon=AgendaEstudios
+Categories=Education;Office;
+Keywords=agenda;estudio;calendario;tareas;
+StartupNotify=true
