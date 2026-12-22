@@ -19,6 +19,7 @@ Es una sola página HTML, sin servidor. Los datos se guardan en el navegador y, 
   - Grupos de calendarios (Universidad, Deportes, Trabajo, Otras, Eventos, Sesiones, Entregas) que se pueden mostrar u ocultar.
   - Paleta de colores de Google Calendar.
 - **Horario semanal** con clases y otras actividades (trabajo, deporte…).
+- **Asistencia a deporte**: marca "he ido" o "no he ido" en cada gimnasio o entrenamiento, desde Hoy o el calendario.
 - **Tareas** con fecha y hora de entrega, prioridad, horas estimadas, documentos enlazados y tiempo dedicado.
 - **Temporizador**: Pomodoro configurable o cronómetro. El tiempo se guarda en la asignatura y tarea elegidas.
 - **Estadísticas**: horas por día y por asignatura, objetivos semanales y exportación a CSV.
