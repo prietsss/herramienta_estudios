@@ -8,7 +8,10 @@ Es una sola página HTML, sin servidor. Los datos se guardan en el navegador y, 
 
 ## Funciones
 
-- **Hoy**: tiempo estudiado hoy y en la semana, racha, accesos rápidos por asignatura, clases del día y entregas próximas.
+- **Hoy**: plan del día, avance semanal, accesos rápidos por asignatura y entregas próximas, además de:
+  - **Escribe y ordena**: apuntas las cosas tal cual ("entrega SE martes 16h", "gym lunes y jueves a las 19:00") y las convierte en tareas, eventos, bloques semanales o hábitos.
+  - **Top 3** del día, **hábitos**, **rachas**, **ejercicio** y **lectura**.
+- **Año**: cuadrícula con un cuadro por día (estudio, hábitos, ejercicio o lectura) y rueda de áreas con nota del 1 al 10.
 - **Calendario** con vista semanal (tipo Google Calendar) y mensual:
   - Arrastrar para mover, tirar del borde para cambiar la duración y arrastrar en un hueco para crear.
   - Bloques que se repiten cada semana o de un solo día. Al mover uno recurrente pregunta si es "solo este día" o "todas las semanas".
@@ -57,3 +60,7 @@ Fuera de Omarchy, cambia `omarchy-launch-webapp` por `chromium --app=`.
 ## Versión local
 
 Puedes abrir también `index.html` directamente desde el disco (`file://`). Con la misma sincronización tendrás los mismos datos que en la web. Además, en local funciona el botón **Vincular carpeta**, que enlaza documentos de tu ordenador sin copiarlos.
+
+## Tipografías
+
+Big Shoulders, Schibsted Grotesk y JetBrains Mono, incrustadas en `index.html` y publicadas bajo la SIL Open Font License 1.1.
